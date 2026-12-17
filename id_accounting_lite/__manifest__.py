@@ -29,7 +29,12 @@
                 'data/psak_iai_account_groups.xml',
                 'data/psak_iai_chart_of_accounts.xml',
                 'views/lite_views.xml'],
-    'images': ['static/description/banner.png'],
+    'images': [   'static/description/banner.png',
+                  'static/description/img/05_help_rujukan_iai.png',
+                  'static/description/img/01_dashboard.png',
+                  'static/description/img/02_efaktur_coretax.png',
+                  'static/description/img/03_channel_routing.png',
+                  'static/description/img/04_dual_book_assets.png'],
     'installable': True,
     'application': True,
     'auto_install': False}
