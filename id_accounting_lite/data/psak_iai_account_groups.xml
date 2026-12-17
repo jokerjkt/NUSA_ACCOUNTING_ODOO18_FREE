@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- PSAK IAI Account Groups - Complete SAK Compliant -->
+
+    <!-- AKTIVA LANCAR -->
+    <record id="group_1110_kas" model="account.group">
+        <field name="name">1-11 Kas dan Setara Kas</field>
+        <field name="code_prefix_start">111001</field>
+        <field name="code_prefix_end">111009</field>
+    </record>
+
+    <record id="group_1120_investasi_pendek" model="account.group">
+        <field name="name">1-12 Investasi Jangka Pendek</field>
+        <field name="code_prefix_start">112001</field>
+        <field name="code_prefix_end">112009</field>
+    </record>
+
+    <record id="group_1130_piutang" model="account.group">
+        <field name="name">1-13 Piutang</field>
+        <field name="code_prefix_start">113001</field>
+        <field name="code_prefix_end">113019</field>
+    </record>
+
+    <record id="group_1140_persediaan" model="account.group">
+        <field name="name">1-14 Persediaan</field>
+        <field name="code_prefix_start">114001</field>
+        <field name="code_prefix_end">114019</field>
+    </record>
+
+    <record id="group_1150_aset_lain_pendek" model="account.group">
+        <field name="name">1-15 Aset Lainnya (Jangka Pendek)</field>
+        <field name="code_prefix_start">115001</field>
+        <field name="code_prefix_end">115019</field>
+    </record>
+
+    <!-- AKTIVA TIDAK LANCAR -->
+    <record id="group_1210_aset_tak_berwujud" model="account.group">
+        <field name="name">1-21 Aset Tak Berwujud</field>
+        <field name="code_prefix_start">121001</field>
+        <field name="code_prefix_end">121009</field>
+    </record>
+
+    <record id="group_1220_aset_tetap" model="account.group">
+        <field name="name">1-22 Aset Tetap</field>
+        <field name="code_prefix_start">122001</field>
+        <field name="code_prefix_end">122019</field>
+    </record>
+
+    <record id="group_1230_investasi_panjang" model="account.group">
+        <field name="name">1-23 Investasi Jangka Panjang</field>
+        <field name="code_prefix_start">123001</field>
+        <field name="code_prefix_end">123009</field>
+    </record>
+
+    <!-- KEWAJIBAN -->
+    <record id="group_2110_kewajiban_pendek" model="account.group">
+        <field name="name">2-11 Kewajiban Jangka Pendek</field>
+        <field name="code_prefix_start">211001</field>
+        <field name="code_prefix_end">211029</field>
+    </record>
+
+    <record id="group_2210_kewajiban_panjang" model="account.group">
+        <field name="name">2-21 Kewajiban Jangka Panjang</field>
+        <field name="code_prefix_start">221001</field>
+        <field name="code_prefix_end">221019</field>
+    </record>
+
+    <!-- EKUITAS -->
+    <record id="group_3100_modal" model="account.group">
+        <field name="name">3-1 Modal</field>
+        <field name="code_prefix_start">310001</field>
+        <field name="code_prefix_end">310009</field>
+    </record>
+
+    <record id="group_3200_laba" model="account.group">
+        <field name="name">3-2 Laba Ditahan dan Laba Tahun Berjalan</field>
+        <field name="code_prefix_start">320001</field>
+        <field name="code_prefix_end">320009</field>
+    </record>
+
+    <record id="group_3300_labarugi_komprehensif" model="account.group">
+        <field name="name">3-3 Laba/Rugi Komprehensif Lain</field>
+        <field name="code_prefix_start">330001</field>
+        <field name="code_prefix_end">330009</field>
+    </record>
+
+    <!-- PENDAPATAN -->
+    <record id="group_4100_penjualan" model="account.group">
+        <field name="name">4-1 Penjualan</field>
+        <field name="code_prefix_start">410001</field>
+        <field name="code_prefix_end">410019</field>
+    </record>
+
+    <record id="group_4200_pendapatan_lain" model="account.group">
+        <field name="name">4-2 Pendapatan Lain-lain</field>
+        <field name="code_prefix_start">420001</field>
+        <field name="code_prefix_end">420019</field>
+    </record>
+
+    <record id="group_4300_pendapatan_nonop" model="account.group">
+        <field name="name">4-3 Pendapatan Non-Operasional</field>
+        <field name="code_prefix_start">430001</field>
+        <field name="code_prefix_end">430009</field>
+    </record>
+
+    <!-- HPP -->
+    <record id="group_5100_hpp" model="account.group">
+        <field name="name">5-1 Harga Pokok Penjualan</field>
+        <field name="code_prefix_start">510001</field>
+        <field name="code_prefix_end">510019</field>
+    </record>
+
+    <!-- BEBAN -->
+    <record id="group_6100_gaji" model="account.group">
+        <field name="name">6-1 Beban Gaji dan Penghasilan</field>
+        <field name="code_prefix_start">610001</field>
+        <field name="code_prefix_end">610019</field>
+    </record>
+
+    <record id="group_6200_sewa" model="account.group">
+        <field name="name">6-2 Beban Sewa</field>
+        <field name="code_prefix_start">620001</field>
+        <field name="code_prefix_end">620009</field>
+    </record>
+
+    <record id="group_6300_utilitas" model="account.group">
+        <field name="name">6-3 Beban Utilitas</field>
+        <field name="code_prefix_start">630001</field>
+        <field name="code_prefix_end">630009</field>
+    </record>
+
+    <record id="group_6400_asuransi" model="account.group">
+        <field name="name">6-4 Beban Asuransi</field>
+        <field name="code_prefix_start">640001</field>
+        <field name="code_prefix_end">640009</field>
+    </record>
+
+    <record id="group_6500_perjalanan" model="account.group">
+        <field name="name">6-5 Beban Perjalanan</field>
+        <field name="code_prefix_start">650001</field>
+        <field name="code_prefix_end">650009</field>
+    </record>
+
+    <record id="group_6600_pemeliharaan" model="account.group">
+        <field name="name">6-6 Beban Pemeliharaan</field>
+        <field name="code_prefix_start">660001</field>
+        <field name="code_prefix_end">660009</field>
+    </record>
+
+    <record id="group_6700_perlengkapan" model="account.group">
+        <field name="name">6-7 Beban Perlengkapan</field>
+        <field name="code_prefix_start">670001</field>
+        <field name="code_prefix_end">670009</field>
+    </record>
+
+    <record id="group_6800_pajak" model="account.group">
+        <field name="name">6-8 Beban Pajak</field>
+        <field name="code_prefix_start">680001</field>
+        <field name="code_prefix_end">680009</field>
+    </record>
+
+    <record id="group_6900_umum" model="account.group">
+        <field name="name">6-9 Beban Administrasi dan Umum</field>
+        <field name="code_prefix_start">690001</field>
+        <field name="code_prefix_end">690019</field>
+    </record>
+
+    <record id="group_6A00_penyusutan" model="account.group">
+        <field name="name">6-A Beban Penyusutan dan Amortisasi</field>
+        <field name="code_prefix_start">6A0001</field>
+        <field name="code_prefix_end">6A0009</field>
+    </record>
+
+    <record id="group_6B00_selisih_kurs" model="account.group">
+        <field name="name">6-B Beban Selisih Kurs dan Lainnya</field>
+        <field name="code_prefix_start">6B0001</field>
+        <field name="code_prefix_end">6B0009</field>
+    </record>
+
+    <!-- PPH BADAN -->
+    <record id="group_7100_pph" model="account.group">
+        <field name="name">7-1 Beban PPh Badan</field>
+        <field name="code_prefix_start">710001</field>
+        <field name="code_prefix_end">710009</field>
+    </record>
+
+    <!-- OCI -->
+    <record id="group_8100_oci" model="account.group">
+        <field name="name">8-1 Pendapatan/Laba Komprehensif Lain</field>
+        <field name="code_prefix_start">810001</field>
+        <field name="code_prefix_end">810009</field>
+    </record>
+
+    <!-- PAJAK TANGGUHAN -->
+    <record id="group_9100_pajak_tangguhan" model="account.group">
+        <field name="name">9-1 Aset/Liabilitas Pajak Tangguhan</field>
+        <field name="code_prefix_start">910001</field>
+        <field name="code_prefix_end">910009</field>
+    </record>
+</odoo>
