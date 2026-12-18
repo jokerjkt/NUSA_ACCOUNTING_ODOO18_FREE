@@ -1,11 +1,11 @@
 {   'name': 'NusaAccounting Lite (SAK IAI CoA & KSPKI Starter)',
-    'version': '18.0.1.0.0',
+    'version': '20.0.1.0.0',
     'category': 'Accounting/Localization',
-    'summary': 'Free Indonesian SAK IAI Chart of Accounts & 4-Pillar KSPKI Starter for Odoo 18 CE',
+    'summary': 'Free Indonesian SAK IAI Chart of Accounts & 4-Pillar KSPKI Starter for Odoo 20 CE',
     'description': '\n'
                    'NusaAccounting Lite (Free Community Edition)\n'
                    '=============================================\n'
-                   'Paket pembuka gratis (Freemium Starter) berbasis SAK IAI untuk Odoo 18 CE:\n'
+                   'Paket pembuka gratis (Freemium Starter) berbasis SAK IAI untuk Odoo 20 CE:\n'
                    '- Chart of Accounts SAK IAI Lengkap (200+ Akun & Account Groups)\n'
                    '- Pemilih Standar 4 Pilar KSPKI (SAK EP 2025, SAK Indonesia, SAK '
                    'Internasional, SAK EMKM)\n'
@@ -25,7 +25,7 @@
     'license': 'LGPL-3',
     'live_test_url': 'https://demo.nusaaccounting.id',
     'depends': ['account', 'l10n_id'],
-    'data': [   'security/ir.model.access.csv',
+    'data': [   'security/ir.access.csv',
                 'data/psak_iai_account_groups.xml',
                 'data/psak_iai_chart_of_accounts.xml',
                 'views/lite_views.xml'],

@@ -17,6 +17,7 @@
             <field name="name">Kas</field>
             <field name="account_type">asset_cash</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1110_kas"/>
         </record>
 
         <record id="act_111002_bank" model="account.account">
@@ -24,6 +25,7 @@
             <field name="name">Bank</field>
             <field name="account_type">asset_cash</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1110_kas"/>
         </record>
 
         <record id="act_111003_bank_koras" model="account.account">
@@ -31,6 +33,7 @@
             <field name="name">Bank Korporasi (Koras)</field>
             <field name="account_type">asset_cash</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1110_kas"/>
         </record>
 
         <record id="act_111004_kas_koperasi" model="account.account">
@@ -38,6 +41,7 @@
             <field name="name">Kas Kecil (Petty Cash)</field>
             <field name="account_type">asset_cash</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1110_kas"/>
         </record>
 
         <record id="act_111005_tabungan" model="account.account">
@@ -45,6 +49,7 @@
             <field name="name">Tabungan</field>
             <field name="account_type">asset_cash</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1110_kas"/>
         </record>
 
         <record id="act_111006_setara_kas" model="account.account">
@@ -52,6 +57,7 @@
             <field name="name">Investasi Jangka Pendek Sangat Likuid</field>
             <field name="account_type">asset_cash</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1110_kas"/>
         </record>
 
         <!-- 1.1.2 Investasi Jangka Pendek -->
@@ -59,18 +65,21 @@
             <field name="code">112001</field>
             <field name="name">Deposito Berjangka</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1120_investasi_pendek"/>
         </record>
 
         <record id="act_112002_obligasi" model="account.account">
             <field name="code">112002</field>
             <field name="name">Obligasi Jangka Pendek</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1120_investasi_pendek"/>
         </record>
 
         <record id="act_112003_saham" model="account.account">
             <field name="code">112003</field>
             <field name="name">Saham Jangka Pendek</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1120_investasi_pendek"/>
         </record>
 
         <!-- 1.1.3 Piutang -->
@@ -79,6 +88,7 @@
             <field name="name">Piutang Usaha</field>
             <field name="account_type">asset_receivable</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1130_piutang"/>
         </record>
 
         <record id="act_113002_piutang_pegawai" model="account.account">
@@ -86,6 +96,7 @@
             <field name="name">Piutang Karyawan</field>
             <field name="account_type">asset_receivable</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1130_piutang"/>
         </record>
 
         <record id="act_113003_piutang_dividen" model="account.account">
@@ -93,6 +104,7 @@
             <field name="name">Piutang Dividen</field>
             <field name="account_type">asset_receivable</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1130_piutang"/>
         </record>
 
         <record id="act_113004_piutang_bungas" model="account.account">
@@ -100,6 +112,7 @@
             <field name="name">Piutang Bunga</field>
             <field name="account_type">asset_receivable</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1130_piutang"/>
         </record>
 
         <record id="act_113005_piutang_pajak" model="account.account">
@@ -107,6 +120,7 @@
             <field name="name">Piutang Pajak</field>
             <field name="account_type">asset_receivable</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1130_piutang"/>
         </record>
 
         <record id="act_113006_piutang_lain" model="account.account">
@@ -114,12 +128,14 @@
             <field name="name">Piutang Lain-lain</field>
             <field name="account_type">asset_receivable</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_1130_piutang"/>
         </record>
 
         <record id="act_113010_cadangan_piutang" model="account.account">
             <field name="code">113010</field>
             <field name="name">Cadangan Kerugian Penurunan Nilai Piutang</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1130_piutang"/>
         </record>
 
         <!-- 1.1.4 Persediaan -->
@@ -127,42 +143,49 @@
             <field name="code">114001</field>
             <field name="name">Persediaan Barang Dagang</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1140_persediaan"/>
         </record>
 
         <record id="act_114002_persediaan_bahan" model="account.account">
             <field name="code">114002</field>
             <field name="name">Persediaan Bahan Baku</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1140_persediaan"/>
         </record>
 
         <record id="act_114003_persediaan_bpj" model="account.account">
             <field name="code">114003</field>
             <field name="name">Persediaan Barang Dalam Proses</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1140_persediaan"/>
         </record>
 
         <record id="act_114004_persediaan_bj" model="account.account">
             <field name="code">114004</field>
             <field name="name">Persediaan Barang Jadi</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1140_persediaan"/>
         </record>
 
         <record id="act_114005_persediaan_bmp" model="account.account">
             <field name="code">114005</field>
             <field name="name">Persediaan Bahan Penolong</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1140_persediaan"/>
         </record>
 
         <record id="act_114006_persediaan_suku" model="account.account">
             <field name="code">114006</field>
             <field name="name">Persediaan Suku Cadang</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1140_persediaan"/>
         </record>
 
         <record id="act_114010_cadangan_persediaan" model="account.account">
             <field name="code">114010</field>
             <field name="name">Cadangan Penurunan Nilai Persediaan</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1140_persediaan"/>
         </record>
 
         <!-- 1.1.5 Aset Lainnya -->
@@ -170,42 +193,49 @@
             <field name="code">115001</field>
             <field name="name">Uang Muka Pembelian</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1150_aset_lain_pendek"/>
         </record>
 
         <record id="act_115002_asuransi_bayar_dimuka" model="account.account">
             <field name="code">115002</field>
             <field name="name">Asuransi Dibayar Dimuka</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1150_aset_lain_pendek"/>
         </record>
 
         <record id="act_115003_sewa_bayar_dimuka" model="account.account">
             <field name="code">115003</field>
             <field name="name">Sewa Dibayar Dimuka</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1150_aset_lain_pendek"/>
         </record>
 
         <record id="act_115004_biaya_dibayar_dimuka" model="account.account">
             <field name="code">115004</field>
             <field name="name">Biaya Dibayar Dimuka</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1150_aset_lain_pendek"/>
         </record>
 
         <record id="act_115005_pajak_dibayar_dimuka" model="account.account">
             <field name="code">115005</field>
             <field name="name">Pajak Dibayar Dimuka</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1150_aset_lain_pendek"/>
         </record>
 
         <record id="act_115006_tagihan_piutang" model="account.account">
             <field name="code">115006</field>
             <field name="name">Tagihan Piutang Obligasi</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1150_aset_lain_pendek"/>
         </record>
 
         <record id="act_115010_piutang_operasional" model="account.account">
             <field name="code">115010</field>
             <field name="name">Piutang Operasional Lainnya</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1150_aset_lain_pendek"/>
         </record>
 
         <!-- 1.2 AKTIVA TIDAK LANCAR (Non-Current Assets) -->
@@ -214,48 +244,56 @@
             <field name="code">121001</field>
             <field name="name">Hak Cipta</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1210_aset_tak_berwujud"/>
         </record>
 
         <record id="act_121002_patent" model="account.account">
             <field name="code">121002</field>
             <field name="name">Hak Paten</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1210_aset_tak_berwujud"/>
         </record>
 
         <record id="act_121003_merek" model="account.account">
             <field name="code">121003</field>
             <field name="name">Merek Dagang</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1210_aset_tak_berwujud"/>
         </record>
 
         <record id="act_121004_lisensi" model="account.account">
             <field name="code">121004</field>
             <field name="name">Lisensi</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1210_aset_tak_berwujud"/>
         </record>
 
         <record id="act_121005_goodwill" model="account.account">
             <field name="code">121005</field>
             <field name="name">Goodwill</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1210_aset_tak_berwujud"/>
         </record>
 
         <record id="act_121006_hak_sewa" model="account.account">
             <field name="code">121006</field>
             <field name="name">Hak Sewa</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1210_aset_tak_berwujud"/>
         </record>
 
         <record id="act_121007_biaya_pengembangan" model="account.account">
             <field name="code">121007</field>
             <field name="name">Biaya Pengembangan</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1210_aset_tak_berwujud"/>
         </record>
 
         <record id="act_121008_akum_amortisasi" model="account.account">
             <field name="code">121008</field>
             <field name="name">Akumulasi Amortisasi Aset Tak Berwujud</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1210_aset_tak_berwujud"/>
         </record>
 
         <!-- 1.2.2 Aset Tetap -->
@@ -263,96 +301,112 @@
             <field name="code">122001</field>
             <field name="name">Tanah</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122002_bangunan" model="account.account">
             <field name="code">122002</field>
             <field name="name">Bangunan</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122003_akum_penyusutan_bangunan" model="account.account">
             <field name="code">122003</field>
             <field name="name">Akumulasi Penyusutan Bangunan</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122004_kendaraan" model="account.account">
             <field name="code">122004</field>
             <field name="name">Kendaraan</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122005_akum_penyusutan_kendaraan" model="account.account">
             <field name="code">122005</field>
             <field name="name">Akumulasi Penyusutan Kendaraan</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122006_peralatan_kantor" model="account.account">
             <field name="code">122006</field>
             <field name="name">Peralatan Kantor</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122007_akum_penyusutan_peralatan" model="account.account">
             <field name="code">122007</field>
             <field name="name">Akumulasi Penyusutan Peralatan Kantor</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122008_mesin" model="account.account">
             <field name="code">122008</field>
             <field name="name">Mesin dan Pabrik</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122009_akum_penyusutan_mesin" model="account.account">
             <field name="code">122009</field>
             <field name="name">Akumulasi Penyusutan Mesin dan Pabrik</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122010_inventaris" model="account.account">
             <field name="code">122010</field>
             <field name="name">Inventaris Kantor</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122011_akum_penyusutan_inventaris" model="account.account">
             <field name="code">122011</field>
             <field name="name">Akumulasi Penyusutan Inventaris</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122012_komputer" model="account.account">
             <field name="code">122012</field>
             <field name="name">Peralatan Komputer</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122013_akum_penyusutan_komputer" model="account.account">
             <field name="code">122013</field>
             <field name="name">Akumulasi Penyusutan Peralatan Komputer</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122014_tanaman" model="account.account">
             <field name="code">122014</field>
             <field name="name">Tanaman</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122015_akum_penyusutan_tanaman" model="account.account">
             <field name="code">122015</field>
             <field name="name">Akumulasi Penyusutan Tanaman</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <record id="act_122016_asset_konstruksi" model="account.account">
             <field name="code">122016</field>
             <field name="name">Aset dalam Konstruksi</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1220_aset_tetap"/>
         </record>
 
         <!-- 1.2.3 Aset Tak Berwujud Lainnya -->
@@ -360,48 +414,56 @@
             <field name="code">123001</field>
             <field name="name">Uang Muka Jangka Panjang</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1230_investasi_panjang"/>
         </record>
 
         <record id="act_123002_jaminan" model="account.account">
             <field name="code">123002</field>
             <field name="name">Jaminan</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1230_investasi_panjang"/>
         </record>
 
         <record id="act_123003_piutang_pajak_panjang" model="account.account">
             <field name="code">123003</field>
             <field name="name">Piutang Pajak Jangka Panjang</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1230_investasi_panjang"/>
         </record>
 
         <record id="act_123004_piutang_lain_panjang" model="account.account">
             <field name="code">123004</field>
             <field name="name">Piutang Lain Jangka Panjang</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1230_investasi_panjang"/>
         </record>
 
         <record id="act_123005_investasi_anak" model="account.account">
             <field name="code">123005</field>
             <field name="name">Investasi pada Entitas Anak</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1230_investasi_panjang"/>
         </record>
 
         <record id="act_123006_investasi_afiliasi" model="account.account">
             <field name="code">123006</field>
             <field name="name">Investasi pada Afiliasi</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1230_investasi_panjang"/>
         </record>
 
         <record id="act_123007_investasi_assoc" model="account.account">
             <field name="code">123007</field>
             <field name="name">Investasi pada Perusahaan Asosiasi</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1230_investasi_panjang"/>
         </record>
 
         <record id="act_123008_investasi_lain" model="account.account">
             <field name="code">123008</field>
             <field name="name">Investasi Jangka Panjang Lainnya</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_1230_investasi_panjang"/>
         </record>
 
         <!-- ======================================== -->
@@ -414,144 +476,168 @@
             <field name="name">Hutang Usaha</field>
             <field name="account_type">liability_payable</field>
             <field name="reconcile">True</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211002_hutang_bank" model="account.account">
             <field name="code">211002</field>
             <field name="name">Hutang Bank Jangka Pendek</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211003_hutang_pajak" model="account.account">
             <field name="code">211003</field>
             <field name="name">Hutang Pajak</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211004_ppn_keluaran" model="account.account">
             <field name="code">211004</field>
             <field name="name">PPN Keluaran</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_115007_ppn_masukan" model="account.account">
             <field name="code">115007</field>
             <field name="name">PPN Masukan</field>
             <field name="account_type">asset_current</field>
+            <field name="parent_id" ref="group_1150_aset_lain_pendek"/>
         </record>
 
         <record id="act_211006_pph_badan" model="account.account">
             <field name="code">211006</field>
             <field name="name">PPh Badan Terutang</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211007_pph_21" model="account.account">
             <field name="code">211007</field>
             <field name="name">PPh 21 Terutang</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211008_pph_23" model="account.account">
             <field name="code">211008</field>
             <field name="name">PPh 23 Terutang</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211009_pph_25" model="account.account">
             <field name="code">211009</field>
             <field name="name">PPh 25 Terutang</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211010_pph_26" model="account.account">
             <field name="code">211010</field>
             <field name="name">PPh 26 Terutang</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211011_hutang_gaji" model="account.account">
             <field name="code">211011</field>
             <field name="name">Hutang Gaji</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211012_hutang_bonus" model="account.account">
             <field name="code">211012</field>
             <field name="name">Hutang Bonus</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211013_hutang_cuti" model="account.account">
             <field name="code">211013</field>
             <field name="name">Hutang Cuti dibayar</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211014_hutang_dividen" model="account.account">
             <field name="code">211014</field>
             <field name="name">Hutang Dividen</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211015_hutang_bunga" model="account.account">
             <field name="code">211015</field>
             <field name="name">Hutang Bunga</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211016_hutang_leasing" model="account.account">
             <field name="code">211016</field>
             <field name="name">Hutang Sewa Guna Usaha Jangka Pendek</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211017_hutang_asuransi" model="account.account">
             <field name="code">211017</field>
             <field name="name">Hutang Premi Asuransi</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211018_uang_muka_penjualan" model="account.account">
             <field name="code">211018</field>
             <field name="name">Uang Muka Penjualan</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211019_pendapatan_diterima_dimuka" model="account.account">
             <field name="code">211019</field>
             <field name="name">Pendapatan Diterima Dimuka</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211020_hutang_lain" model="account.account">
             <field name="code">211020</field>
             <field name="name">Hutang Lain-lain</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211021_biaya_yang_harus_dibayar" model="account.account">
             <field name="code">211021</field>
             <field name="name">Biaya yang Harus Dibayar</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211022_perlengkapan" model="account.account">
             <field name="code">211022</field>
             <field name="name">Perlengkapan yang Harus Dibayar</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211023_hutang_bpjs_kesehatan" model="account.account">
             <field name="code">211023</field>
             <field name="name">Hutang BPJS Kesehatan</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <record id="act_211024_hutang_bpjs_tk" model="account.account">
             <field name="code">211024</field>
             <field name="name">Hutang BPJS Ketenagakerjaan</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_2110_kewajiban_pendek"/>
         </record>
 
         <!-- 2.2 KEWAJIBAN JANGKA PANJANG (Non-Current Liabilities) -->
@@ -559,60 +645,70 @@
             <field name="code">221001</field>
             <field name="name">Hutang Bank Jangka Panjang</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_2210_kewajiban_panjang"/>
         </record>
 
         <record id="act_221002_hutang_obligasi" model="account.account">
             <field name="code">221002</field>
             <field name="name">Hutang Obligasi</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_2210_kewajiban_panjang"/>
         </record>
 
         <record id="act_221003_hutang_leasing_panjang" model="account.account">
             <field name="code">221003</field>
             <field name="name">Hutang Sewa Guna Usaha Jangka Panjang</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_2210_kewajiban_panjang"/>
         </record>
 
         <record id="act_221004_hutang_pajak_panjang" model="account.account">
             <field name="code">221004</field>
             <field name="name">Hutang Pajak Jangka Panjang</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_2210_kewajiban_panjang"/>
         </record>
 
         <record id="act_221005_kewajiban_pensiun" model="account.account">
             <field name="code">221005</field>
             <field name="name">Kewajiban Pensiun</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_2210_kewajiban_panjang"/>
         </record>
 
         <record id="act_221006_kewajiban_jaminan_kerja" model="account.account">
             <field name="code">221006</field>
             <field name="name">Kewajiban Jaminan Pemutusan Hubungan Kerja</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_2210_kewajiban_panjang"/>
         </record>
 
         <record id="act_221007_utang_lain_lain" model="account.account">
             <field name="code">221007</field>
             <field name="name">Utang Lain-lain Jangka Panjang</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_2210_kewajiban_panjang"/>
         </record>
 
         <record id="act_221008_berkah_jangka_panjang" model="account.account">
             <field name="code">221008</field>
             <field name="name">Berhasil Jangka Panjang</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_2210_kewajiban_panjang"/>
         </record>
 
         <record id="act_221009_tanggungan_leasing" model="account.account">
             <field name="code">221009</field>
             <field name="name">Tanggungan Sewa Guna Usaha</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_2210_kewajiban_panjang"/>
         </record>
 
         <record id="act_221010_tanggungan_lain" model="account.account">
             <field name="code">221010</field>
             <field name="name">Tanggungan Lain-lain</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_2210_kewajiban_panjang"/>
         </record>
 
         <!-- ======================================== -->
@@ -623,72 +719,84 @@
             <field name="code">310001</field>
             <field name="name">Modal Saham</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3100_modal"/>
         </record>
 
         <record id="act_310002_modal_setor" model="account.account">
             <field name="code">310002</field>
             <field name="name">Modal Disetor</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3100_modal"/>
         </record>
 
         <record id="act_310003_modal_tambah" model="account.account">
             <field name="code">310003</field>
             <field name="name">Modal Tambahan</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3100_modal"/>
         </record>
 
         <record id="act_310004_share_premium" model="account.account">
             <field name="code">310004</field>
             <field name="name">Share Premium</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3100_modal"/>
         </record>
 
         <record id="act_310005_surplus_revaluasi" model="account.account">
             <field name="code">310005</field>
             <field name="name">Surplus Revaluasi</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3100_modal"/>
         </record>
 
         <record id="act_310006_cadangan_umum" model="account.account">
             <field name="code">310006</field>
             <field name="name">Cadangan Umum</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3100_modal"/>
         </record>
 
         <record id="act_310007_cadangan_khusus" model="account.account">
             <field name="code">310007</field>
             <field name="name">Cadangan Khusus</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3100_modal"/>
         </record>
 
         <record id="act_310008_saham_treasury" model="account.account">
             <field name="code">310008</field>
             <field name="name">Saham Treasury</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3100_modal"/>
         </record>
 
         <record id="act_320001_laba_ditahan" model="account.account">
             <field name="code">320001</field>
             <field name="name">Laba Ditahan</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3200_laba"/>
         </record>
 
         <record id="act_320002_laba_tahun_berjalan" model="account.account">
             <field name="code">320002</field>
             <field name="name">Laba Tahun Berjalan</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3200_laba"/>
         </record>
 
         <record id="act_320003_deviden" model="account.account">
             <field name="code">320003</field>
             <field name="name">Dividen</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3200_laba"/>
         </record>
 
         <record id="act_330001_labarugi_komprehensif" model="account.account">
             <field name="code">330001</field>
             <field name="name">Laba/Rugi Komprehensif Lain</field>
             <field name="account_type">equity</field>
+            <field name="parent_id" ref="group_3300_labarugi_komprehensif"/>
         </record>
 
         <!-- ======================================== -->
@@ -699,96 +807,112 @@
             <field name="code">410001</field>
             <field name="name">Penjualan Barang Dagang</field>
             <field name="account_type">income</field>
+            <field name="parent_id" ref="group_4100_penjualan"/>
         </record>
 
         <record id="act_410002_penjualan_jasa" model="account.account">
             <field name="code">410002</field>
             <field name="name">Pendapatan Jasa</field>
             <field name="account_type">income</field>
+            <field name="parent_id" ref="group_4100_penjualan"/>
         </record>
 
         <record id="act_410003_penjualan_proyek" model="account.account">
             <field name="code">410003</field>
             <field name="name">Penjualan Proyek</field>
             <field name="account_type">income</field>
+            <field name="parent_id" ref="group_4100_penjualan"/>
         </record>
 
         <record id="act_410004_penjualan_ecommerce" model="account.account">
             <field name="code">410004</field>
             <field name="name">Penjualan Online/E-Commerce</field>
             <field name="account_type">income</field>
+            <field name="parent_id" ref="group_4100_penjualan"/>
         </record>
 
         <record id="act_410005_penjualan_grosir" model="account.account">
             <field name="code">410005</field>
             <field name="name">Penjualan Grosir</field>
             <field name="account_type">income</field>
+            <field name="parent_id" ref="group_4100_penjualan"/>
         </record>
 
         <record id="act_410006_penjualan_retail" model="account.account">
             <field name="code">410006</field>
             <field name="name">Penjualan Retail</field>
             <field name="account_type">income</field>
+            <field name="parent_id" ref="group_4100_penjualan"/>
         </record>
 
         <record id="act_410007_penjualan_eksport" model="account.account">
             <field name="code">410007</field>
             <field name="name">Penjualan Ekspor</field>
             <field name="account_type">income</field>
+            <field name="parent_id" ref="group_4100_penjualan"/>
         </record>
 
         <record id="act_410008_diskon_penjualan" model="account.account">
             <field name="code">410008</field>
             <field name="name">Diskon Penjualan</field>
             <field name="account_type">income</field>
+            <field name="parent_id" ref="group_4100_penjualan"/>
         </record>
 
         <record id="act_410009_retur_penjualan" model="account.account">
             <field name="code">410009</field>
             <field name="name">Retur Penjualan</field>
             <field name="account_type">income</field>
+            <field name="parent_id" ref="group_4100_penjualan"/>
         </record>
 
         <record id="act_420001_pendapatan_bunga" model="account.account">
             <field name="code">420001</field>
             <field name="name">Pendapatan Bunga</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_4200_pendapatan_lain"/>
         </record>
 
         <record id="act_420002_pendapatan_sewa" model="account.account">
             <field name="code">420002</field>
             <field name="name">Pendapatan Sewa</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_4200_pendapatan_lain"/>
         </record>
 
         <record id="act_420003_pendapatan_dividen" model="account.account">
             <field name="code">420003</field>
             <field name="name">Pendapatan Dividen</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_4200_pendapatan_lain"/>
         </record>
 
         <record id="act_420004_keuntungan_selisih_kurs" model="account.account">
             <field name="code">420004</field>
             <field name="name">Keuntungan Selisih Kurs</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_4200_pendapatan_lain"/>
         </record>
 
         <record id="act_420005_pendapatan_lain" model="account.account">
             <field name="code">420005</field>
             <field name="name">Pendapatan Lain-lain</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_4200_pendapatan_lain"/>
         </record>
 
         <record id="act_420006_pendapatan_asset_tetap" model="account.account">
             <field name="code">420006</field>
             <field name="name">Pendapatan Pelepasan Aset Tetap</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_4200_pendapatan_lain"/>
         </record>
 
         <record id="act_430001_pendapatan_nonoperasional" model="account.account">
             <field name="code">430001</field>
             <field name="name">Pendapatan Non-Operasional</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_4300_pendapatan_nonop"/>
         </record>
 
         <!-- ======================================== -->
@@ -799,60 +923,70 @@
             <field name="code">510001</field>
             <field name="name">Harga Pokok Penjualan</field>
             <field name="account_type">expense_direct_cost</field>
+            <field name="parent_id" ref="group_5100_hpp"/>
         </record>
 
         <record id="act_510002_hpp_jasa" model="account.account">
             <field name="code">510002</field>
             <field name="name">Harga Pokok Pendapatan Jasa</field>
             <field name="account_type">expense_direct_cost</field>
+            <field name="parent_id" ref="group_5100_hpp"/>
         </record>
 
         <record id="act_510003_hpp_proyek" model="account.account">
             <field name="code">510003</field>
             <field name="name">Harga Pokok Proyek</field>
             <field name="account_type">expense_direct_cost</field>
+            <field name="parent_id" ref="group_5100_hpp"/>
         </record>
 
         <record id="act_510004_biaya_bahan_baku" model="account.account">
             <field name="code">510004</field>
             <field name="name">Biaya Bahan Baku</field>
             <field name="account_type">expense_direct_cost</field>
+            <field name="parent_id" ref="group_5100_hpp"/>
         </record>
 
         <record id="act_510005_biaya_tk_langsung" model="account.account">
             <field name="code">510005</field>
             <field name="name">Biaya Tenaga Kerja Langsung</field>
             <field name="account_type">expense_direct_cost</field>
+            <field name="parent_id" ref="group_5100_hpp"/>
         </record>
 
         <record id="act_510006_biaya_overhead_pabrik" model="account.account">
             <field name="code">510006</field>
             <field name="name">Biaya Overhead Pabrik</field>
             <field name="account_type">expense_direct_cost</field>
+            <field name="parent_id" ref="group_5100_hpp"/>
         </record>
 
         <record id="act_510007_biaya_pengiriman" model="account.account">
             <field name="code">510007</field>
             <field name="name">Biaya Pengiriman/Pengangkutan</field>
             <field name="account_type">expense_direct_cost</field>
+            <field name="parent_id" ref="group_5100_hpp"/>
         </record>
 
         <record id="act_510008_diskon_pembelian" model="account.account">
             <field name="code">510008</field>
             <field name="name">Diskon Pembelian</field>
             <field name="account_type">expense_direct_cost</field>
+            <field name="parent_id" ref="group_5100_hpp"/>
         </record>
 
         <record id="act_510009_retur_pembelian" model="account.account">
             <field name="code">510009</field>
             <field name="name">Retur Pembelian</field>
             <field name="account_type">expense_direct_cost</field>
+            <field name="parent_id" ref="group_5100_hpp"/>
         </record>
 
         <record id="act_510010_biaya_pemeliharaan_mesin" model="account.account">
             <field name="code">510010</field>
             <field name="name">Biaya Pemeliharaan Mesin Produksi</field>
             <field name="account_type">expense_direct_cost</field>
+            <field name="parent_id" ref="group_5100_hpp"/>
         </record>
 
         <!-- ======================================== -->
@@ -864,72 +998,84 @@
             <field name="code">610001</field>
             <field name="name">Beban Gaji Pokok</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610002_beban_tunjangan" model="account.account">
             <field name="code">610002</field>
             <field name="name">Beban Tunjangan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610003_beban_lembur" model="account.account">
             <field name="code">610003</field>
             <field name="name">Beban Lembur</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610004_beban_bonus" model="account.account">
             <field name="code">610004</field>
             <field name="name">Beban Bonus</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610005_beban_thr" model="account.account">
             <field name="code">610005</field>
             <field name="name">Beban THR</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610006_beban_pajak_penghasilan" model="account.account">
             <field name="code">610006</field>
             <field name="name">Beban PPh 21</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610007_beban_bpjs_kesehatan" model="account.account">
             <field name="code">610007</field>
             <field name="name">Beban BPJS Kesehatan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610008_beban_bpjs_ketenagakerjaan" model="account.account">
             <field name="code">610008</field>
             <field name="name">Beban BPJS Ketenagakerjaan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610009_beban_pensiun" model="account.account">
             <field name="code">610009</field>
             <field name="name">Beban Pensiun</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610010_beban_training" model="account.account">
             <field name="code">610010</field>
             <field name="name">Beban Pelatihan/Kursus</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610011_beban_rekrutmen" model="account.account">
             <field name="code">610011</field>
             <field name="name">Beban Rekrutmen</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <record id="act_610012_beban_lembaga" model="account.account">
             <field name="code">610012</field>
             <field name="name">Beban Lembaga Keuangan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6100_gaji"/>
         </record>
 
         <!-- 6.2 Beban Sewa -->
@@ -937,30 +1083,35 @@
             <field name="code">620001</field>
             <field name="name">Beban Sewa Gedung/Kantor</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6200_sewa"/>
         </record>
 
         <record id="act_620002_beban_sewa_kendaraan" model="account.account">
             <field name="code">620002</field>
             <field name="name">Beban Sewa Kendaraan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6200_sewa"/>
         </record>
 
         <record id="act_620003_beban_sewa_mesin" model="account.account">
             <field name="code">620003</field>
             <field name="name">Beban Sewa Mesin</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6200_sewa"/>
         </record>
 
         <record id="act_620004_beban_sewa_perangkat" model="account.account">
             <field name="code">620004</field>
             <field name="name">Beban Sewa Peralatan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6200_sewa"/>
         </record>
 
         <record id="act_620005_beban_sewa_gudang" model="account.account">
             <field name="code">620005</field>
             <field name="name">Beban Sewa Gudang</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6200_sewa"/>
         </record>
 
         <!-- 6.3 Beban Utilitas -->
@@ -968,24 +1119,28 @@
             <field name="code">630001</field>
             <field name="name">Beban Listrik</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6300_utilitas"/>
         </record>
 
         <record id="act_630002_beban_air" model="account.account">
             <field name="code">630002</field>
             <field name="name">Beban Air</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6300_utilitas"/>
         </record>
 
         <record id="act_630003_beban_telepon" model="account.account">
             <field name="code">630003</field>
             <field name="name">Beban Telepon/Internet</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6300_utilitas"/>
         </record>
 
         <record id="act_630004_beban_gas" model="account.account">
             <field name="code">630004</field>
             <field name="name">Beban Gas</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6300_utilitas"/>
         </record>
 
         <!-- 6.4 Beban Asuransi -->
@@ -993,30 +1148,35 @@
             <field name="code">640001</field>
             <field name="name">Beban Asuransi Kerugian</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6400_asuransi"/>
         </record>
 
         <record id="act_640002_beban_asuransi_kendaraan" model="account.account">
             <field name="code">640002</field>
             <field name="name">Beban Asuransi Kendaraan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6400_asuransi"/>
         </record>
 
         <record id="act_640003_beban_asuransi_gedung" model="account.account">
             <field name="code">640003</field>
             <field name="name">Beban Asuransi Gedung</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6400_asuransi"/>
         </record>
 
         <record id="act_640004_beban_asuransi_karyawan" model="account.account">
             <field name="code">640004</field>
             <field name="name">Beban Asuransi Karyawan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6400_asuransi"/>
         </record>
 
         <record id="act_640005_beban_asuransi_harta" model="account.account">
             <field name="code">640005</field>
             <field name="name">Beban Asuransi Harta Benda</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6400_asuransi"/>
         </record>
 
         <!-- 6.5 Beban Perjalanan -->
@@ -1024,24 +1184,28 @@
             <field name="code">650001</field>
             <field name="name">Beban Perjalanan Dinas</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6500_perjalanan"/>
         </record>
 
         <record id="act_650002_beban_akomodasi" model="account.account">
             <field name="code">650002</field>
             <field name="name">Beban Akomodasi</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6500_perjalanan"/>
         </record>
 
         <record id="act_650003_beban_transportasi" model="account.account">
             <field name="code">650003</field>
             <field name="name">Beban Transportasi</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6500_perjalanan"/>
         </record>
 
         <record id="act_650004_beban_um_transport" model="account.account">
             <field name="code">650004</field>
             <field name="name">Beban Uang Makan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6500_perjalanan"/>
         </record>
 
         <!-- 6.6 Beban Pemeliharaan dan Perbaikan -->
@@ -1049,30 +1213,35 @@
             <field name="code">660001</field>
             <field name="name">Beban Pemeliharaan Gedung</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6600_pemeliharaan"/>
         </record>
 
         <record id="act_660002_beban_pemeliharaan_kendaraan" model="account.account">
             <field name="code">660002</field>
             <field name="name">Beban Pemeliharaan Kendaraan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6600_pemeliharaan"/>
         </record>
 
         <record id="act_660003_beban_pemeliharaan_mesin" model="account.account">
             <field name="code">660003</field>
             <field name="name">Beban Pemeliharaan Mesin</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6600_pemeliharaan"/>
         </record>
 
         <record id="act_660004_beban_pemeliharaan_kantor" model="account.account">
             <field name="code">660004</field>
             <field name="name">Beban Pemeliharaan Kantor</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6600_pemeliharaan"/>
         </record>
 
         <record id="act_660005_beban_perbaikan" model="account.account">
             <field name="code">660005</field>
             <field name="name">Beban Perbaikan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6600_pemeliharaan"/>
         </record>
 
         <!-- 6.7 Beban Perlengkapan dan ATK -->
@@ -1080,24 +1249,28 @@
             <field name="code">670001</field>
             <field name="name">Beban ATK</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6700_perlengkapan"/>
         </record>
 
         <record id="act_670002_beban_perlengkapan" model="account.account">
             <field name="code">670002</field>
             <field name="name">Beban Perlengkapan Kantor</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6700_perlengkapan"/>
         </record>
 
         <record id="act_670003_beban_cetak" model="account.account">
             <field name="code">670003</field>
             <field name="name">Beban Cetakan/Stensil</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6700_perlengkapan"/>
         </record>
 
         <record id="act_670004_beban_kirim" model="account.account">
             <field name="code">670004</field>
             <field name="name">Beban Pengiriman</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6700_perlengkapan"/>
         </record>
 
         <!-- 6.8 Beban Pajak -->
@@ -1105,24 +1278,28 @@
             <field name="code">680001</field>
             <field name="name">Beban Pajak Bumi dan Bangunan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6800_pajak"/>
         </record>
 
         <record id="act_680002_beban_pajak_kendaraan" model="account.account">
             <field name="code">680002</field>
             <field name="name">Beban Pajak Kendaraan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6800_pajak"/>
         </record>
 
         <record id="act_680003_beban_pajak_reklame" model="account.account">
             <field name="code">680003</field>
             <field name="name">Beban Pajak Reklame</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6800_pajak"/>
         </record>
 
         <record id="act_680004_beban_pajak_lain" model="account.account">
             <field name="code">680004</field>
             <field name="name">Beban Pajak Lainnya</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6800_pajak"/>
         </record>
 
         <!-- 6.9 Beban Administrasi dan Umum -->
@@ -1130,72 +1307,84 @@
             <field name="code">690001</field>
             <field name="name">Beban Jasa Akuntan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690002_beban_hukum" model="account.account">
             <field name="code">690002</field>
             <field name="name">Beban Jasa Hukum</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690003_beban_konsultan" model="account.account">
             <field name="code">690003</field>
             <field name="name">Beban Konsultan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690004_beban_keanggotaan" model="account.account">
             <field name="code">690004</field>
             <field name="name">Beban Iuran Keanggotaan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690005_beban_sum_bakti" model="account.account">
             <field name="code">690005</field>
             <field name="name">Beban Sumbangan/Sosial</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690006_beban_keamanan" model="account.account">
             <field name="code">690006</field>
             <field name="name">Beban Keamanan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690007_beban_kebersihan" model="account.account">
             <field name="code">690007</field>
             <field name="name">Beban Kebersihan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690008_beban_parkir" model="account.account">
             <field name="code">690008</field>
             <field name="name">Beban Parkir</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690009_beban_komisi_penjualan" model="account.account">
             <field name="code">690009</field>
             <field name="name">Beban Komisi Penjualan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690010_beban_iklan" model="account.account">
             <field name="code">690010</field>
             <field name="name">Beban Iklan/Promosi</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690011_beban_pameran" model="account.account">
             <field name="code">690011</field>
             <field name="name">Beban Pameran</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <record id="act_690012_beban_pengembangan" model="account.account">
             <field name="code">690012</field>
             <field name="name">Beban Pengembangan Bisnis</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6900_umum"/>
         </record>
 
         <!-- 6.10 Beban Penyusutan dan Amortisasi -->
@@ -1203,42 +1392,49 @@
             <field name="code">6A0001</field>
             <field name="name">Beban Penyusutan Bangunan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6A00_penyusutan"/>
         </record>
 
         <record id="act_6A0002_beban_penyusutan_kendaraan" model="account.account">
             <field name="code">6A0002</field>
             <field name="name">Beban Penyusutan Kendaraan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6A00_penyusutan"/>
         </record>
 
         <record id="act_6A0003_beban_penyusutan_peralatan" model="account.account">
             <field name="code">6A0003</field>
             <field name="name">Beban Penyusutan Peralatan Kantor</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6A00_penyusutan"/>
         </record>
 
         <record id="act_6A0004_beban_penyusutan_mesin" model="account.account">
             <field name="code">6A0004</field>
             <field name="name">Beban Penyusutan Mesin</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6A00_penyusutan"/>
         </record>
 
         <record id="act_6A0005_beban_penyusutan_inventaris" model="account.account">
             <field name="code">6A0005</field>
             <field name="name">Beban Penyusutan Inventaris</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6A00_penyusutan"/>
         </record>
 
         <record id="act_6A0006_beban_penyusutan_komputer" model="account.account">
             <field name="code">6A0006</field>
             <field name="name">Beban Penyusutan Peralatan Komputer</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6A00_penyusutan"/>
         </record>
 
         <record id="act_6A0007_beban_amortisasi" model="account.account">
             <field name="code">6A0007</field>
             <field name="name">Beban Amortisasi Aset Tak Berwujud</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6A00_penyusutan"/>
         </record>
 
         <!-- 6.11 Beban Selisih Kurs -->
@@ -1246,36 +1442,42 @@
             <field name="code">6B0001</field>
             <field name="name">Beban Selisih Kurs</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6B00_selisih_kurs"/>
         </record>
 
         <record id="act_6B0002_beban_bunga" model="account.account">
             <field name="code">6B0002</field>
             <field name="name">Beban Bunga</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6B00_selisih_kurs"/>
         </record>
 
         <record id="act_6B0003_beban_bank" model="account.account">
             <field name="code">6B0003</field>
             <field name="name">Beban Administrasi Bank</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6B00_selisih_kurs"/>
         </record>
 
         <record id="act_6B0004_beban_kerugian_piutang" model="account.account">
             <field name="code">6B0004</field>
             <field name="name">Beban Kerugian Piutang Tak Tertagih</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6B00_selisih_kurs"/>
         </record>
 
         <record id="act_6B0005_beban_kerugian_lain" model="account.account">
             <field name="code">6B0005</field>
             <field name="name">Beban Kerugian Lain-lain</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6B00_selisih_kurs"/>
         </record>
 
         <record id="act_6B0006_beban_lain_lain" model="account.account">
             <field name="code">6B0006</field>
             <field name="name">Beban Lain-lain</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_6B00_selisih_kurs"/>
         </record>
 
         <!-- ======================================== -->
@@ -1286,6 +1488,7 @@
             <field name="code">710001</field>
             <field name="name">Beban PPh Badan</field>
             <field name="account_type">expense</field>
+            <field name="parent_id" ref="group_7100_pph"/>
         </record>
 
         <!-- ======================================== -->
@@ -1296,48 +1499,56 @@
             <field name="code">810001</field>
             <field name="name">Selisih Kurs Translasi</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_8100_oci"/>
         </record>
 
         <record id="act_810002_selisih_kurs_realisasi" model="account.account">
             <field name="code">810002</field>
             <field name="name">Selisih Kurs Realisasi</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_8100_oci"/>
         </record>
 
         <record id="act_810003_saham_quota" model="account.account">
             <field name="code">810003</field>
             <field name="name">Efek Investasi Saham</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_8100_oci"/>
         </record>
 
         <record id="act_810004_hasil_produksi" model="account.account">
             <field name="code">810004</field>
             <field name="name">Hasil Investasi Ekuitas</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_8100_oci"/>
         </record>
 
         <record id="act_810005_instrumen_derivatif" model="account.account">
             <field name="code">810005</field>
             <field name="name">Instrumen Derivatif</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_8100_oci"/>
         </record>
 
         <record id="act_810006_perubahan_nilai_wajar" model="account.account">
             <field name="code">810006</field>
             <field name="name">Perubahan Nilai Wajar</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_8100_oci"/>
         </record>
 
         <record id="act_810007_hasil_aset_hak" model="account.account">
             <field name="code">810007</field>
             <field name="name">Hasil Aset Hak</field>
             <field name="account_type">income_other</field>
+            <field name="parent_id" ref="group_8100_oci"/>
         </record>
 
         <record id="act_810008_biaya_yang_belum_dihitung" model="account.account">
             <field name="code">810008</field>
             <field name="name">Biaya yang Belum Dihitung</field>
             <field name="account_type">liability_current</field>
+            <field name="parent_id" ref="group_8100_oci"/>
         </record>
 
         <!-- ======================================== -->
@@ -1348,12 +1559,14 @@
             <field name="code">910001</field>
             <field name="name">Aset Pajak Tangguhan</field>
             <field name="account_type">asset_non_current</field>
+            <field name="parent_id" ref="group_9100_pajak_tangguhan"/>
         </record>
 
         <record id="act_910002_liabilitas_pajak_tangguhan" model="account.account">
             <field name="code">910002</field>
             <field name="name">Liabilitas Pajak Tangguhan</field>
             <field name="account_type">liability_non_current</field>
+            <field name="parent_id" ref="group_9100_pajak_tangguhan"/>
         </record>
 
     </data>
