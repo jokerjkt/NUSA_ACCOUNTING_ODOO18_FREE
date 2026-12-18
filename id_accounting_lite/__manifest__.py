@@ -1,5 +1,5 @@
 {   'name': 'NusaAccounting Lite (SAK IAI CoA & KSPKI Starter)',
-    'version': '18.0.1.0.0',
+    'version': '19.0.1.0.0',
     'category': 'Accounting/Localization',
     'summary': 'Free Indonesian SAK IAI Chart of Accounts & 4-Pillar KSPKI Starter for Odoo 18 CE',
     'description': '\n'

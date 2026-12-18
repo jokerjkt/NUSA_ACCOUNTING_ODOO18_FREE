@@ -1,6 +1,6 @@
-# NusaAccounting Lite (Odoo 18.0 Free Starter - LGPL-3)
+# NusaAccounting Lite (Odoo 19.0 Free Starter - LGPL-3)
 
-Paket starter gratis Chart of Accounts SAK IAI (200+ akun) & Selector 4 Pilar KSPKI untuk Odoo 18.0 Community Edition oleh **Susilo R** (`susilojkt@gmail.com`).
+Paket starter gratis Chart of Accounts SAK IAI (200+ akun) & Selector 4 Pilar KSPKI untuk Odoo 19.0 Community Edition oleh **Susilo R** (`susilojkt@gmail.com`).
 
 ## Ekosistem Nusa Suite (Odoo 18 Released)
 - **NusaBoard Executive Dashboard**: https://apps.odoo.com/apps/modules/18.0/nusaboard_executive_dashboard
@@ -8,4 +8,4 @@ Paket starter gratis Chart of Accounts SAK IAI (200+ akun) & Selector 4 Pilar KS
 - **NusaHR PRO**: https://apps.odoo.com/apps/modules/18.0/hr_payroll_indonesia_pro
 
 Registrasi SSH Odoo Apps:
-`ssh://git@github.com/jokerjkt/NUSA_ACCOUNTING_ODOO18_FREE.git#18.0`
+`ssh://git@github.com/jokerjkt/NUSA_ACCOUNTING_ODOO18_FREE.git#19.0`
